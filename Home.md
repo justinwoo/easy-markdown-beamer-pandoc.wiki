@@ -4,9 +4,9 @@ I plan to write some extra random details here that don't fit in source.md.
 
 This is really useful if you want to show a slightly larger amount of code:
 
-```
+````
 \small
 ```hs
 My code here
 ```
-```
+````
